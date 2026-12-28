@@ -4,7 +4,7 @@
 
 One line naming the song kept on repeat in headphones the longest, with the moment that keeps the replay button pressed.
 
-`main.ts` (Node standard library only) reads `entry.txt` from `MAKEFUN_BOT_DIR` (default: its own directory) and writes it to `entry.txt` under `MAKEFUN_OUTPUT_DIR` (default: `/output`), creating that directory with `mkdirSync`. The entry is validated as a single line of 1–200 characters before it is written.
+`main.ts` (Node standard library only) holds the sharpened one-line entry and writes it to `entry.txt` under `MAKEFUN_OUTPUT_DIR` (default: `/output`), creating that directory with `mkdirSync`. Before writing, it validates the entry as a single line of 1–200 characters opening with the quoted song title and mentioning the headphones detail. `entry.txt` in this repo mirrors the same line.
 
 Run locally:
 
